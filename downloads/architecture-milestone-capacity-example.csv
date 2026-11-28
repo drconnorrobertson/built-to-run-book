@@ -1,0 +1,5 @@
+Option,Architect available hours,Permit hours,Design review hours,Proposal architect hours,Proposal delegate hours,Other architect hours,Architect hours remaining,Condition to confirm
+Take all proposal work,24,10,8,9,0,0,-3,Confirm added review capacity or move date
+Delegate four hours,24,10,8,5,4,0,1,Confirm delegate availability and retain final architect review
+Move proposal,24,10,8,0,0,0,6,Confirm revised date and next week review capacity
+Delegate with extra permit meeting,24,10,8,5,4,2,-1,Resolve remaining architect shortfall before confirmation
