@@ -2489,6 +2489,26 @@
       "source": "/:path([^/].*)/",
       "destination": "/:path",
       "permanent": true
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-reviewer-capacity/index.html",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-reviewer-capacity",
+      "permanent": true
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-project-staffing-lookahead/index.html",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-project-staffing-lookahead",
+      "permanent": true
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-consultant-handoff-capacity/index.html",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-consultant-handoff-capacity",
+      "permanent": true
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity/index.html",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity",
+      "permanent": true
     }
   ],
   "buildCommand": "python3 scripts/prepare-static.py && python3 scripts/verify-indexing.py dist && python3 scripts/verify-faq-content.py dist",
@@ -3981,6 +4001,22 @@
     {
       "source": "/resources/read-unfinished-work-age",
       "destination": "/resources/read-unfinished-work-age/index.html"
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-reviewer-capacity",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-reviewer-capacity/index.html"
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-project-staffing-lookahead",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-project-staffing-lookahead/index.html"
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-consultant-handoff-capacity",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-consultant-handoff-capacity/index.html"
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity/index.html"
     }
   ]
 }
