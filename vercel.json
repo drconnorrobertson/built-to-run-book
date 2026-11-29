@@ -2509,6 +2509,16 @@
       "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity/index.html",
       "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity",
       "permanent": true
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-staff-leave-coverage/index.html",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-staff-leave-coverage",
+      "permanent": true
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-milestone-delay-restaffing/index.html",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-milestone-delay-restaffing",
+      "permanent": true
     }
   ],
   "buildCommand": "python3 scripts/prepare-static.py && python3 scripts/verify-indexing.py dist && python3 scripts/verify-faq-content.py dist",
@@ -4017,6 +4027,14 @@
     {
       "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity",
       "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-proposal-start-date-capacity/index.html"
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-staff-leave-coverage",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-staff-leave-coverage/index.html"
+    },
+    {
+      "source": "/workflows/ai-capacity-planning/architecture-firms/architecture-milestone-delay-restaffing",
+      "destination": "/workflows/ai-capacity-planning/architecture-firms/architecture-milestone-delay-restaffing/index.html"
     }
   ]
 }
