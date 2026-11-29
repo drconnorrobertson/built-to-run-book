@@ -731,6 +731,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/sop-dry-run-checklist/index.html",
+      "destination": "/blog/sop-dry-run-checklist",
+      "permanent": true
+    },
+    {
       "source": "/blog/how-to-write-sop/index.html",
       "destination": "/blog/how-to-write-sop",
       "permanent": true
@@ -2607,6 +2612,10 @@
     {
       "source": "/blog/hiring-for-systems-not-skills",
       "destination": "/blog/hiring-for-systems-not-skills/index.html"
+    },
+    {
+      "source": "/blog/sop-dry-run-checklist",
+      "destination": "/blog/sop-dry-run-checklist/index.html"
     },
     {
       "source": "/blog/how-to-write-sop",
